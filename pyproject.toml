@@ -6,6 +6,7 @@ readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
     "entsoe-py>=0.8.1",
+    "holidays>=0.111",
     "matplotlib>=3.11.2",
     "numpy>=2.5.4",
     "openmeteo-requests>=1.7.5",
@@ -16,4 +17,10 @@ dependencies = [
     "retry-requests>=2.0.0",
     "scikit-learn>=1.9.1",
     "seaborn>=0.13.2",
+    "statsmodels>=0.15.0",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
 ]
