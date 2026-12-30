@@ -24,3 +24,7 @@ dependencies = [
 dev = [
     "ipykernel>=7.4.0",
 ]
+
+
+[tool.pyright]
+extraPaths = ["processing/scripts", "analysis/scripts"]
